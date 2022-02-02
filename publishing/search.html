@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>검색</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="./search.css">
+</head>
+<body>
+    <header>
+        <div id="wrap">
+            <div id="logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5VOIJTKhQNgBLepC2ZrFqrEJ4s8fKh0FySbaKu-kQk9IHaRPOo8h6nQ6oglSQX4GxciM&usqp=CAU" alt="logo">
+            </div>
+            
+            <div id="box_header_search">
+                <label id="searchArea" for="search">
+                    <input type="text" id="search" spellcheck="false" autocorrect="off" autocomplete="off" autocapitalize="off">
+                    <button id="submitBtn">
+                        <i class="fas fa-search"></i> <!-- search icon font -->
+                    </button>
+                </label>
+                <input type="button" value="필터" id="fillterBtn">
+            </div>
+
+            <div class="headerNav">
+                <a href="">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+                <a href="">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    <div id="container">
+        <a href="" class="item">
+            <div class="itemLogo">
+                <img src="https://thumbnail8.coupangcdn.com/thumbnails/remote/230x230ex/image/rs_quotation_api/aighddvu/a7511b08af304bc6bc4055c3c90f124c.jpg" alt="product image">
+            </div>
+            <div class="itemName">hello World</div>
+            <div class="priceTag">
+                <strong>1,234</strong>원
+            </div>
+        </a>
+    </div>
+    
+    <div id="fillterArea">
+        <div id="fillterMain">
+            <p>많이 들어갈까 했지만 많이 넣으면 더미값 넣을떄 귀찮아 질 것 같아서 적당히 세개...</p>
+            <br>
+            <div>
+                <label for="somthing">somthing</label>
+                <input type="checkbox" id="somthing">
+            </div>
+            <div>
+                <label for="somthing">somthing</label>
+                <input type="checkbox" id="somthing">
+            </div>
+            <div>
+                <label for="somthing">somthing</label>
+                <input type="checkbox" id="somthing">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
