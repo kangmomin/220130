@@ -1,5 +1,11 @@
 <script>
+    import {onMount} from "svelte"
     let fillterOpen = false
+    const link = "https://koldin.myddns.me"
+
+    onMount(async () => {
+        const res = await fetech(link + "/1")
+    })
 </script>
 
 <style>
@@ -15,7 +21,7 @@ header {
     width: 120rem;
     justify-content: space-between;
 }
-#wrap > * { margin: auto 0; }/* header height set */
+#wrap > * { margin: auto 0; } /* header height set */
 
 /* ===== logo ===== */
 #logo > img {
@@ -89,6 +95,8 @@ header {
     top: 0;
     display: flex;
     flex-direction: column;
+    width: 100%;
+    height: 100%;
 }
 
 #fillterMain {
