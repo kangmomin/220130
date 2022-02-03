@@ -1,0 +1,24 @@
+e-commerce: 2022/02/04 06:15:20 connect.go:35: open config/db.json: The system cannot find the path specified.
+e-commerce: 2022/02/04 06:15:20 connect.go:41: invalid argument
+e-commerce: 2022/02/04 06:15:20 connect.go:47: unexpected end of JSON input
+e-commerce: 2022/02/04 06:15:20 connect.go:22: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/04 06:37:04 connect.go:35: open config/db.json: The system cannot find the path specified.
+e-commerce: 2022/02/04 06:37:04 connect.go:41: invalid argument
+e-commerce: 2022/02/04 06:37:04 connect.go:47: unexpected end of JSON input
+e-commerce: 2022/02/04 06:37:04 connect.go:22: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/04 06:37:29 connect.go:35: open config/db.json: The system cannot find the path specified.
+e-commerce: 2022/02/04 06:37:29 connect.go:41: invalid argument
+e-commerce: 2022/02/04 06:37:29 connect.go:47: unexpected end of JSON input
+e-commerce: 2022/02/04 06:37:29 connect.go:22: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/04 06:39:47 connect.go:35: open config/db.json: The system cannot find the path specified.
+e-commerce: 2022/02/04 06:39:47 connect.go:41: invalid argument
+e-commerce: 2022/02/04 06:39:47 connect.go:47: unexpected end of JSON input
+e-commerce: 2022/02/04 06:39:47 connect.go:22: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/04 06:40:38 connect.go:35: open config/db.json: The system cannot find the path specified.
+e-commerce: 2022/02/04 06:40:38 connect.go:41: invalid argument
+e-commerce: 2022/02/04 06:40:38 connect.go:47: unexpected end of JSON input
+e-commerce: 2022/02/04 06:40:38 connect.go:22: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/04 06:43:57 products.go:26: Error 1146: Table 'ecommerce.products' doesn't exist
+e-commerce: 2022/02/04 07:06:59 products.go:34: sql: expected 9 destination arguments in Scan, not 6
+e-commerce: 2022/02/04 07:12:45 products.go:34: sql: expected 9 destination arguments in Scan, not 8
+e-commerce: 2022/02/04 07:14:23 products.go:34: sql: Scan error on column index 5, name "category": unsupported Scan, storing driver.Value type []uint8 into type *[]string
