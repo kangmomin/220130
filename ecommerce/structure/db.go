@@ -9,6 +9,7 @@ type DBConfig struct {
 
 type Products struct {
 	Id         int     `json:"id"`
+	SellerId   int     `json:"sellerId"`   //판매자 아이디
 	Name       string  `json:"name"`       //제품 이름
 	Price      int     `json:"price"`      //가격
 	Vendor     string  `json:"vendor"`     //판매처
