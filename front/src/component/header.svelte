@@ -1,11 +1,5 @@
 <script>
-    import {onMount} from "svelte"
     let fillterOpen = false
-    const link = "https://koldin.myddns.me"
-
-    onMount(async () => {
-        const res = await fetech(link + "/1")
-    })
 </script>
 
 <style>
