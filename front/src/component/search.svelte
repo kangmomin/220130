@@ -1,4 +1,14 @@
 <script>
+    import {onMount} from "svelte"
+    let data = []
+    const link = "http://koldin.myddns.me"
+
+    onMount(async () => {
+        let res = await fetch(link + "/products")
+        res = await res.json()
+        if(res.error == true) return 
+        data = res.data
+    })
 </script>
 
 <style>
@@ -43,14 +53,20 @@
 </style>
 
 <div id="container">
+    {#if data.length < 1}
+        <h1 style="font-size:50px">page not found</h1>
+    {:else}
+    {#each data as data}
     <!-- svelte-ignore a11y-invalid-attribute -->
-    <a href="" class="item">
+    <a href="{data.id}" class="item">
         <div class="itemLogo">
-            <img src="https://thumbnail8.coupangcdn.com/thumbnails/remote/230x230ex/image/rs_quotation_api/aighddvu/a7511b08af304bc6bc4055c3c90f124c.jpg" alt="product_image">
+            <img src="{data.image}" alt="product_image">
         </div>
-        <div class="itemName">hello World</div>
+        <div class="itemName">{data.name}</div>
         <div class="priceTag">
-            <strong>1,234</strong>원
+            <strong>{data.price}</strong>원
         </div>
     </a>
+    {/each}
+    {/if}
 </div>
