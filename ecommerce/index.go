@@ -14,5 +14,5 @@ func main() {
 
 	app.HandleFunc("/products", router.GetProducts).Methods("GET")
 
-	http.ListenAndServe(":3000", app)
+	http.ListenAndServe(":80", app)
 }
