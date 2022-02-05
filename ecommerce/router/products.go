@@ -13,9 +13,9 @@ var db = database.DB
 var log = logger.Logger
 
 type resJson struct {
-	Message string
-	Error   bool
-	Data    []structure.Products
+	Message string               `json:"message"`
+	Error   bool                 `json:"error"`
+	Data    []structure.Products `json:"data"`
 }
 
 func GetProducts(res http.ResponseWriter, req *http.Request) {
@@ -56,7 +56,3 @@ func GetProducts(res http.ResponseWriter, req *http.Request) {
 	res.WriteHeader(200)
 	fmt.Fprint(res, string(productsJson))
 }
-
-// func addProduct(res http.ResponseWriter, req *http.Request) {
-
-// }
