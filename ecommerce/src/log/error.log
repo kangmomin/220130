@@ -22,3 +22,2486 @@ e-commerce: 2022/02/04 06:43:57 products.go:26: Error 1146: Table 'ecommerce.pro
 e-commerce: 2022/02/04 07:06:59 products.go:34: sql: expected 9 destination arguments in Scan, not 6
 e-commerce: 2022/02/04 07:12:45 products.go:34: sql: expected 9 destination arguments in Scan, not 8
 e-commerce: 2022/02/04 07:14:23 products.go:34: sql: Scan error on column index 5, name "category": unsupported Scan, storing driver.Value type []uint8 into type *[]string
+e-commerce: 2022/02/06 09:56:58 connect.go:20: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 09:57:43 connect.go:20: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 09:58:09 connect.go:20: sql: unknown driver "" (forgotten import?)
+2022/02/06 09:58:24 http: panic serving [::1]:3475: runtime error: invalid memory address or nil pointer dereference
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc00021e2a0}, 0xc00023e300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc00021e2a0}, 0xc00023e300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc00021e2a0}, 0xc00023e300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e018, {0xac0e50, 0xc00021e2a0}, 0xc00023e300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc00021e2a0}, 0xc00023e300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc00021e2a0}, 0xc00023e100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a61e0, {0xac1ff8, 0xc000028280})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:24 http: panic serving [::1]:3476: runtime error: invalid memory address or nil pointer dereference
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc00021e460}, 0xc00023e500)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc00021e460}, 0xc00023e500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc00021e460}, 0xc00023e500)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e048, {0xac0e50, 0xc00021e460}, 0xc00023e500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc00021e460}, 0xc00023e500)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc00021e460}, 0xc0000c4000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000188000, {0xac1ff8, 0xc0000b40c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:24 http: panic serving [::1]:3485: runtime error: invalid memory address or nil pointer dereference
+goroutine 54 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc0000b80e0}, 0xc0000c4300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc0000b80e0}, 0xc0000c4300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc0000b80e0}, 0xc0000c4300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000b6090, {0xac0e50, 0xc0000b80e0}, 0xc0000c4300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc0000b80e0}, 0xc0000c4300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc0000b80e0}, 0xc0000c4100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000270000, {0xac1ff8, 0xc0000b4180})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:25 http: panic serving [::1]:3492: runtime error: invalid memory address or nil pointer dereference
+goroutine 55 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc0000b82a0}, 0xc0000c4700)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc0000b82a0}, 0xc0000c4700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc0000b82a0}, 0xc0000c4700)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000b60c0, {0xac0e50, 0xc0000b82a0}, 0xc0000c4700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc0000b82a0}, 0xc0000c4700)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc0000b82a0}, 0xc0000c4400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0002700a0, {0xac1ff8, 0xc0000b4280})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:25 http: panic serving [::1]:3493: runtime error: invalid memory address or nil pointer dereference
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc00021e620}, 0xc00023e900)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc00021e620}, 0xc00023e900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc00021e620}, 0xc00023e900)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e078, {0xac0e50, 0xc00021e620}, 0xc00023e900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc00021e620}, 0xc00023e900)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc00021e620}, 0xc00023e600)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a6280, {0xac1ff8, 0xc0002161c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:25 http: panic serving [::1]:3494: runtime error: invalid memory address or nil pointer dereference
+goroutine 57 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc00021e700}, 0xc00023ec00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc00021e700}, 0xc00023ec00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc00021e700}, 0xc00023ec00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e0a8, {0xac0e50, 0xc00021e700}, 0xc00023ec00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc00021e700}, 0xc00023ec00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc00021e700}, 0xc0000c4800)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000270140, {0xac1ff8, 0xc0000b4380})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:30 http: panic serving [::1]:3504: runtime error: invalid memory address or nil pointer dereference
+goroutine 59 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc000158000}, 0xc000142400)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc000158000}, 0xc000142400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc000158000}, 0xc000142400)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004180, {0xac0e50, 0xc000158000}, 0xc000142400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc000158000}, 0xc000142400)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc000158000}, 0xc0000c4900)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0002701e0, {0xac1ff8, 0xc0000b4400})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:30 http: panic serving [::1]:3505: runtime error: invalid memory address or nil pointer dereference
+goroutine 22 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc00021e7e0}, 0xc00023f000)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc00021e7e0}, 0xc00023f000)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc00021e7e0}, 0xc00023f000)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e0d8, {0xac0e50, 0xc00021e7e0}, 0xc00023f000)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc00021e7e0}, 0xc00023f000)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc00021e7e0}, 0xc00023ed00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a6320, {0xac1ff8, 0xc000216340})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:30 http: panic serving [::1]:3506: runtime error: invalid memory address or nil pointer dereference
+goroutine 61 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xa4d020, 0xc67a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xac2030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xac2030, 0xc000014040}, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xac0e50, 0xc0001580e0}, 0xc000142800)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xaa5eb8, {0xac0e50, 0xc0001580e0}, 0xc000142800)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xac0e50, 0xc0001580e0}, 0xc000142800)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000041b0, {0xac0e50, 0xc0001580e0}, 0xc000142800)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xac0e50, 0xc0001580e0}, 0xc000142800)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xac0e50, 0xc0001580e0}, 0xc000142500)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000270280, {0xac1ff8, 0xc0000283c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 09:58:39 connect.go:20: sql: unknown driver "" (forgotten import?)
+2022/02/06 09:58:58 http: panic serving [::1]:3603: runtime error: invalid memory address or nil pointer dereference
+goroutine 6 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x8ed020, 0xb07a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x962030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x960e50, 0xc0000a8000}, 0xc000096200)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x945eb8, {0x960e50, 0xc0000a8000}, 0xc000096200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x960e50, 0xc0000a8000}, 0xc000096200)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000ae000, {0x960e50, 0xc0000a8000}, 0xc000096200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x960e50, 0xc0000a8000}, 0xc000096200)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x960e50, 0xc0000a8000}, 0xc0001a2100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005abe0, {0x961ff8, 0xc00008a000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:58 http: panic serving [::1]:3604: runtime error: invalid memory address or nil pointer dereference
+goroutine 7 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x8ed020, 0xb07a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x962030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x960e50, 0xc0000a80e0}, 0xc000096500)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x945eb8, {0x960e50, 0xc0000a80e0}, 0xc000096500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x960e50, 0xc0000a80e0}, 0xc000096500)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000ae030, {0x960e50, 0xc0000a80e0}, 0xc000096500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x960e50, 0xc0000a80e0}, 0xc000096500)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x960e50, 0xc0000a80e0}, 0xc0001a2000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ac80, {0x961ff8, 0xc00018c000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:58:58 http: panic serving [::1]:3605: runtime error: invalid memory address or nil pointer dereference
+goroutine 8 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x8ed020, 0xb07a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x962030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x960e50, 0xc0000a81c0}, 0xc000096900)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x945eb8, {0x960e50, 0xc0000a81c0}, 0xc000096900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x960e50, 0xc0000a81c0}, 0xc000096900)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000ae060, {0x960e50, 0xc0000a81c0}, 0xc000096900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x960e50, 0xc0000a81c0}, 0xc000096900)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x960e50, 0xc0000a81c0}, 0xc000096600)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ad20, {0x961ff8, 0xc00008a1c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:59:29 http: panic serving [::1]:3648: runtime error: invalid memory address or nil pointer dereference
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x8ed020, 0xb07a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x962030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x960e50, 0xc0001ba000}, 0xc0001a2500)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x945eb8, {0x960e50, 0xc0001ba000}, 0xc0001a2500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x960e50, 0xc0001ba000}, 0xc0001a2500)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001be000, {0x960e50, 0xc0001ba000}, 0xc0001a2500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x960e50, 0xc0001ba000}, 0xc0001a2500)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x960e50, 0xc0001ba000}, 0xc000142100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000fc000, {0x961ff8, 0xc000028340})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:59:29 http: panic serving [::1]:3649: runtime error: invalid memory address or nil pointer dereference
+goroutine 9 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x8ed020, 0xb07a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x962030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x960e50, 0xc0000a82a0}, 0xc000096c00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x945eb8, {0x960e50, 0xc0000a82a0}, 0xc000096c00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x960e50, 0xc0000a82a0}, 0xc000096c00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000ae090, {0x960e50, 0xc0000a82a0}, 0xc000096c00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x960e50, 0xc0000a82a0}, 0xc000096c00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x960e50, 0xc0000a82a0}, 0xc0001a2200)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005adc0, {0x961ff8, 0xc00018c100})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:59:29 http: panic serving [::1]:3650: runtime error: invalid memory address or nil pointer dereference
+goroutine 23 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x8ed020, 0xb07a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x962030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x962030, 0xc000014040}, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x931511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x960e50, 0xc0001580e0}, 0xc000142500)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x945eb8, {0x960e50, 0xc0001580e0}, 0xc000142500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x960e50, 0xc0001580e0}, 0xc000142500)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004210, {0x960e50, 0xc0001580e0}, 0xc000142500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x960e50, 0xc0001580e0}, 0xc000142500)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x960e50, 0xc0001580e0}, 0xc000142200)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000fc0a0, {0x961ff8, 0xc0000283c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 09:59:43 connect.go:20: sql: unknown driver "" (forgotten import?)
+2022/02/06 09:59:52 http: panic serving [::1]:3728: runtime error: invalid memory address or nil pointer dereference
+goroutine 6 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x111d020, 0x1337a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x1192030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1190e50, 0xc0001580e0}, 0xc000142400)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x1175eb8, {0x1190e50, 0xc0001580e0}, 0xc000142400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1190e50, 0xc0001580e0}, 0xc000142400)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004210, {0x1190e50, 0xc0001580e0}, 0xc000142400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x1190e50, 0xc0001580e0}, 0xc000142400)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x1190e50, 0xc0001580e0}, 0xc00009c000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005abe0, {0x1191ff8, 0xc00008a000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:59:52 http: panic serving [::1]:3729: runtime error: invalid memory address or nil pointer dereference
+goroutine 7 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x111d020, 0x1337a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x1192030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1190e50, 0xc0000b4000}, 0xc00009c300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x1175eb8, {0x1190e50, 0xc0000b4000}, 0xc00009c300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1190e50, 0xc0000b4000}, 0xc00009c300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000b8000, {0x1190e50, 0xc0000b4000}, 0xc00009c300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x1190e50, 0xc0000b4000}, 0xc00009c300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x1190e50, 0xc0000b4000}, 0xc000142100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ac80, {0x1191ff8, 0xc000028340})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 09:59:52 http: panic serving [::1]:3730: runtime error: invalid memory address or nil pointer dereference
+goroutine 9 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x111d020, 0x1337a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x1192030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1190e50, 0xc0000b40e0}, 0xc00009c700)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x1175eb8, {0x1190e50, 0xc0000b40e0}, 0xc00009c700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1190e50, 0xc0000b40e0}, 0xc00009c700)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000b8030, {0x1190e50, 0xc0000b40e0}, 0xc00009c700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x1190e50, 0xc0000b40e0}, 0xc00009c700)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x1190e50, 0xc0000b40e0}, 0xc00009c400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ad20, {0x1191ff8, 0xc00008a140})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:00:03 http: panic serving [::1]:3751: runtime error: invalid memory address or nil pointer dereference
+goroutine 10 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x111d020, 0x1337a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x1192030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1190e50, 0xc00021e000}, 0xc000204200)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x1175eb8, {0x1190e50, 0xc00021e000}, 0xc000204200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1190e50, 0xc00021e000}, 0xc000204200)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000226000, {0x1190e50, 0xc00021e000}, 0xc000204200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x1190e50, 0xc00021e000}, 0xc000204200)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x1190e50, 0xc00021e000}, 0xc00009c800)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005adc0, {0x1191ff8, 0xc00008a240})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:00:03 http: panic serving [::1]:3752: runtime error: invalid memory address or nil pointer dereference
+goroutine 11 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x111d020, 0x1337a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x1192030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1190e50, 0xc0001b2000}, 0xc00019a300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x1175eb8, {0x1190e50, 0xc0001b2000}, 0xc00019a300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1190e50, 0xc0001b2000}, 0xc00019a300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001b6000, {0x1190e50, 0xc0001b2000}, 0xc00019a300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x1190e50, 0xc0001b2000}, 0xc00019a300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x1190e50, 0xc0001b2000}, 0xc00019a000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ae60, {0x1191ff8, 0xc000192000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:00:03 http: panic serving [::1]:3753: runtime error: invalid memory address or nil pointer dereference
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x111d020, 0x1337a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x1192030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x1192030, 0xc000014040}, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1161511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1190e50, 0xc0001b20e0}, 0xc00019a700)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x1175eb8, {0x1190e50, 0xc0001b20e0}, 0xc00019a700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1190e50, 0xc0001b20e0}, 0xc00019a700)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001b6030, {0x1190e50, 0xc0001b20e0}, 0xc00019a700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x1190e50, 0xc0001b20e0}, 0xc00019a700)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x1190e50, 0xc0001b20e0}, 0xc00019a400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000fc000, {0x1191ff8, 0xc000192140})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:00:28 connect.go:20: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:01:17 http: panic serving [::1]:3954: runtime error: invalid memory address or nil pointer dereference
+goroutine 4 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x9ed020, 0xc07a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xa62030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xa62030, 0xc000014040}, {0xa31511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xa62030, 0xc000014040}, {0xa31511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xa31511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xa60e50, 0xc0000bc000}, 0xc0000a8300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xa45eb8, {0xa60e50, 0xc0000bc000}, 0xc0000a8300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xa60e50, 0xc0000bc000}, 0xc0000a8300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000c2000, {0xa60e50, 0xc0000bc000}, 0xc0000a8300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00014c000, {0xa60e50, 0xc0000bc000}, 0xc0000a8300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000150000}, {0xa60e50, 0xc0000bc000}, 0xc0000a8000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000050be0, {0xa61ff8, 0xc000090040})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:01:58 connect.go:20: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:01:59 http: panic serving 127.0.0.1:4423: runtime error: invalid memory address or nil pointer dereference
+goroutine 19 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf4d020, 0x1167a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfc2030, 0xc00011a010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfc2030, 0xc00011a010}, {0xf91511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfc2030, 0xc00011a010}, {0xf91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf91511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc0e50, 0xc0000d0000}, 0xc0000aa400)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfa5eb8, {0xfc0e50, 0xc0000d0000}, 0xc0000aa400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc0e50, 0xc0000d0000}, 0xc0000aa400)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000a2048, {0xfc0e50, 0xc0000d0000}, 0xc0000aa400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000190000, {0xfc0e50, 0xc0000d0000}, 0xc0000aa400)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000194000}, {0xfc0e50, 0xc0000d0000}, 0xc0000aa100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000108be0, {0xfc1ff8, 0xc0000a6040})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:05:19 connect.go:21: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 10:07:43 connect.go:22: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:08:02 http: panic serving [::1]:5483: runtime error: invalid memory address or nil pointer dereference
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc0001a2000}, 0xc00018c300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc0001a2000}, 0xc00018c300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc0001a2000}, 0xc00018c300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001ac000, {0xe41ed0, 0xc0001a2000}, 0xc00018c300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc0001a2000}, 0xc00018c300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc0001a2000}, 0xc000156100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a61e0, {0xe43078, 0xc000028280})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:02 http: panic serving [::1]:5484: runtime error: invalid memory address or nil pointer dereference
+goroutine 19 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc0001a20e0}, 0xc00018c600)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc0001a20e0}, 0xc00018c600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc0001a20e0}, 0xc00018c600)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001ac030, {0xe41ed0, 0xc0001a20e0}, 0xc00018c600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc0001a20e0}, 0xc00018c600)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc0001a20e0}, 0xc00018c000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a6280, {0xe43078, 0xc000184000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:02 http: panic serving [::1]:5485: runtime error: invalid memory address or nil pointer dereference
+goroutine 36 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc000226000}, 0xc000210300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc000226000}, 0xc000210300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc000226000}, 0xc000210300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e000, {0xe41ed0, 0xc000226000}, 0xc000210300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc000226000}, 0xc000210300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc000226000}, 0xc000210000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001ea000, {0xe43078, 0xc00020c000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:03 http: panic serving [::1]:5491: runtime error: invalid memory address or nil pointer dereference
+goroutine 51 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc0002260e0}, 0xc000210600)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc0002260e0}, 0xc000210600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc0002260e0}, 0xc000210600)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e030, {0xe41ed0, 0xc0002260e0}, 0xc000210600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc0002260e0}, 0xc000210600)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc0002260e0}, 0xc000156200)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000256000, {0xe43078, 0xc000028340})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:03 http: panic serving [::1]:5492: runtime error: invalid memory address or nil pointer dereference
+goroutine 52 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc0002261c0}, 0xc000210900)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc0002261c0}, 0xc000210900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc0002261c0}, 0xc000210900)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e060, {0xe41ed0, 0xc0002261c0}, 0xc000210900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc0002261c0}, 0xc000210900)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc0002261c0}, 0xc00018c700)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0002560a0, {0xe43078, 0xc000184200})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:03 http: panic serving [::1]:5493: runtime error: invalid memory address or nil pointer dereference
+goroutine 55 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc00016e000}, 0xc000156600)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc00016e000}, 0xc000156600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc00016e000}, 0xc000156600)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004180, {0xe41ed0, 0xc00016e000}, 0xc000156600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc00016e000}, 0xc000156600)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc00016e000}, 0xc000156300)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000256140, {0xe43078, 0xc000028400})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:08 http: panic serving [::1]:5502: runtime error: invalid memory address or nil pointer dereference
+goroutine 37 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc0001a21c0}, 0xc00018cb00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc0001a21c0}, 0xc00018cb00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc0001a21c0}, 0xc00018cb00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001ac060, {0xe41ed0, 0xc0001a21c0}, 0xc00018cb00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc0001a21c0}, 0xc00018cb00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc0001a21c0}, 0xc000156700)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001ea0a0, {0xe43078, 0xc000028500})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:08 http: panic serving [::1]:5503: runtime error: invalid memory address or nil pointer dereference
+goroutine 7 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc0001a22a0}, 0xc00018ce00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc0001a22a0}, 0xc00018ce00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc0001a22a0}, 0xc00018ce00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001ac090, {0xe41ed0, 0xc0001a22a0}, 0xc00018ce00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc0001a22a0}, 0xc00018ce00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc0001a22a0}, 0xc00018c800)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000058a00, {0xe43078, 0xc000184280})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:08 http: panic serving [::1]:5505: runtime error: invalid memory address or nil pointer dereference
+goroutine 40 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc0001a2380}, 0xc00018d200)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc0001a2380}, 0xc00018d200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc0001a2380}, 0xc00018d200)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001ac0c0, {0xe41ed0, 0xc0001a2380}, 0xc00018d200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc0001a2380}, 0xc00018d200)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc0001a2380}, 0xc00018cf00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001ea140, {0xe43078, 0xc000184400})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:38 http: panic serving [::1]:5542: runtime error: invalid memory address or nil pointer dereference
+goroutine 56 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc00016e0e0}, 0xc000156a00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc00016e0e0}, 0xc000156a00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc00016e0e0}, 0xc000156a00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000041b0, {0xe41ed0, 0xc00016e0e0}, 0xc000156a00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc00016e0e0}, 0xc000156a00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc00016e0e0}, 0xc00018d300)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0002561e0, {0xe43078, 0xc000184500})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:38 http: panic serving [::1]:5543: runtime error: invalid memory address or nil pointer dereference
+goroutine 42 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc0002262a0}, 0xc000210d00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc0002262a0}, 0xc000210d00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc0002262a0}, 0xc000210d00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc00022e090, {0xe41ed0, 0xc0002262a0}, 0xc000210d00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc0002262a0}, 0xc000210d00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc0002262a0}, 0xc000210a00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001ea1e0, {0xe43078, 0xc00020c200})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:08:38 http: panic serving [::1]:5544: runtime error: invalid memory address or nil pointer dereference
+goroutine 9 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc00016e1c0}, 0xc000156e00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc00016e1c0}, 0xc000156e00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc00016e1c0}, 0xc000156e00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000041e0, {0xe41ed0, 0xc00016e1c0}, 0xc000156e00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc00016e1c0}, 0xc000156e00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc00016e1c0}, 0xc000156b00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000058aa0, {0xe43078, 0xc000028600})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:09:38 http: panic serving [::1]:7794: runtime error: invalid memory address or nil pointer dereference
+goroutine 11 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc00016e2a0}, 0xc000157200)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc00016e2a0}, 0xc000157200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc00016e2a0}, 0xc000157200)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004210, {0xe41ed0, 0xc00016e2a0}, 0xc000157200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc00016e2a0}, 0xc000157200)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc00016e2a0}, 0xc00018d400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000058b40, {0xe43078, 0xc000184580})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:09:38 http: panic serving [::1]:7795: runtime error: invalid memory address or nil pointer dereference
+goroutine 43 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc00016e380}, 0xc000157500)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc00016e380}, 0xc000157500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc00016e380}, 0xc000157500)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004240, {0xe41ed0, 0xc00016e380}, 0xc000157500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc00016e380}, 0xc000157500)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc00016e380}, 0xc000156f00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001ea280, {0xe43078, 0xc000028700})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:09:38 http: panic serving [::1]:7796: runtime error: invalid memory address or nil pointer dereference
+goroutine 44 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xdce020, 0xfe9a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xe430b0, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xe430b0, 0xc000014040}, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xe12511, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xe41ed0, 0xc00016e460}, 0xc000157900)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xe26eb8, {0xe41ed0, 0xc00016e460}, 0xc000157900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xe41ed0, 0xc00016e460}, 0xc000157900)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004270, {0xe41ed0, 0xc00016e460}, 0xc000157900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a4000, {0xe41ed0, 0xc00016e460}, 0xc000157900)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0xe41ed0, 0xc00016e460}, 0xc000157600)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001ea320, {0xe43078, 0xc000028880})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:10:25 connect.go:20: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:10:25 http: panic serving [::1]:8173: runtime error: invalid memory address or nil pointer dereference
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x126e020, 0x1488a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x12e3030, 0xc0000ae010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x12e1e50, 0xc000064000}, 0xc00005a300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x12c6ec0, {0x12e1e50, 0xc000064000}, 0xc00005a300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x12e1e50, 0xc000064000}, 0xc00005a300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004018, {0x12e1e50, 0xc000064000}, 0xc00005a300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00012e000, {0x12e1e50, 0xc000064000}, 0xc00005a300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000132000}, {0x12e1e50, 0xc000064000}, 0xc00005a000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009cc80, {0x12e2ff8, 0xc000028040})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:26 http: panic serving 127.0.0.1:8174: runtime error: invalid memory address or nil pointer dereference
+goroutine 4 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x126e020, 0x1488a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x12e3030, 0xc0000ae010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x12e1e50, 0xc00021e000}, 0xc000204200)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x12c6ec0, {0x12e1e50, 0xc00021e000}, 0xc000204200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x12e1e50, 0xc00021e000}, 0xc000204200)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000230000, {0x12e1e50, 0xc00021e000}, 0xc000204200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00012e000, {0x12e1e50, 0xc00021e000}, 0xc000204200)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000132000}, {0x12e1e50, 0xc00021e000}, 0xc0001a4000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00007a000, {0x12e2ff8, 0xc00019c000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:26 http: panic serving 127.0.0.1:8175: runtime error: invalid memory address or nil pointer dereference
+goroutine 22 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x126e020, 0x1488a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x12e3030, 0xc0000ae010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x12e1e50, 0xc0001ba000}, 0xc0001a4300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x12c6ec0, {0x12e1e50, 0xc0001ba000}, 0xc0001a4300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x12e1e50, 0xc0001ba000}, 0xc0001a4300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001c0000, {0x12e1e50, 0xc0001ba000}, 0xc0001a4300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00012e000, {0x12e1e50, 0xc0001ba000}, 0xc0001a4300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000132000}, {0x12e1e50, 0xc0001ba000}, 0xc00005a400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009cd20, {0x12e2ff8, 0xc0000281c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:26 http: panic serving [::1]:8186: runtime error: invalid memory address or nil pointer dereference
+goroutine 5 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x126e020, 0x1488a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x12e3030, 0xc0000ae010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x12e1e50, 0xc0001ba0e0}, 0xc0001a4700)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x12c6ec0, {0x12e1e50, 0xc0001ba0e0}, 0xc0001a4700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x12e1e50, 0xc0001ba0e0}, 0xc0001a4700)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001c0030, {0x12e1e50, 0xc0001ba0e0}, 0xc0001a4700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00012e000, {0x12e1e50, 0xc0001ba0e0}, 0xc0001a4700)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000132000}, {0x12e1e50, 0xc0001ba0e0}, 0xc0001a4400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00007a0a0, {0x12e2ff8, 0xc00019c140})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:31 http: panic serving [::1]:8209: runtime error: invalid memory address or nil pointer dereference
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x126e020, 0x1488a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x12e3030, 0xc0000ae010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x12e1e50, 0xc0001ba1c0}, 0xc0001a4c00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x12c6ec0, {0x12e1e50, 0xc0001ba1c0}, 0xc0001a4c00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x12e1e50, 0xc0001ba1c0}, 0xc0001a4c00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001c0060, {0x12e1e50, 0xc0001ba1c0}, 0xc0001a4c00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00012e000, {0x12e1e50, 0xc0001ba1c0}, 0xc0001a4c00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000132000}, {0x12e1e50, 0xc0001ba1c0}, 0xc0001a4800)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000258000, {0x12e2ff8, 0xc00019c240})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:31 http: panic serving [::1]:8210: runtime error: invalid memory address or nil pointer dereference
+goroutine 36 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x126e020, 0x1488a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x12e3030, 0xc0000ae010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x12e1e50, 0xc00021e0e0}, 0xc000204500)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x12c6ec0, {0x12e1e50, 0xc00021e0e0}, 0xc000204500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x12e1e50, 0xc00021e0e0}, 0xc000204500)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000230030, {0x12e1e50, 0xc00021e0e0}, 0xc000204500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00012e000, {0x12e1e50, 0xc00021e0e0}, 0xc000204500)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000132000}, {0x12e1e50, 0xc00021e0e0}, 0xc0001a4900)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0002580a0, {0x12e2ff8, 0xc00019c2c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:31 http: panic serving [::1]:8212: runtime error: invalid memory address or nil pointer dereference
+goroutine 53 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x126e020, 0x1488a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x12e3030, 0xc0000ae010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x12e3030, 0xc0000ae010}, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x12b251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x12e1e50, 0xc00021e1c0}, 0xc000204900)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x12c6ec0, {0x12e1e50, 0xc00021e1c0}, 0xc000204900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x12e1e50, 0xc00021e1c0}, 0xc000204900)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000230060, {0x12e1e50, 0xc00021e1c0}, 0xc000204900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00012e000, {0x12e1e50, 0xc00021e1c0}, 0xc000204900)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000132000}, {0x12e1e50, 0xc00021e1c0}, 0xc000204600)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000294000, {0x12e2ff8, 0xc000216100})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:10:42 connect.go:20: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:10:44 http: panic serving [::1]:8292: runtime error: invalid memory address or nil pointer dereference
+goroutine 6 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc0001580e0}, 0xc000142300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc0001580e0}, 0xc000142300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc0001580e0}, 0xc000142300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004210, {0x13f1e50, 0xc0001580e0}, 0xc000142300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc0001580e0}, 0xc000142300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc0001580e0}, 0xc000092000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ad20, {0x13f2ff8, 0xc00008a000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:44 http: panic serving [::1]:8293: runtime error: invalid memory address or nil pointer dereference
+goroutine 7 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc0001581c0}, 0xc000142600)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc0001581c0}, 0xc000142600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc0001581c0}, 0xc000142600)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004240, {0x13f1e50, 0xc0001581c0}, 0xc000142600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc0001581c0}, 0xc000142600)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc0001581c0}, 0xc0001a2000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005adc0, {0x13f2ff8, 0xc00018c000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:44 http: panic serving [::1]:8294: runtime error: invalid memory address or nil pointer dereference
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc0001582a0}, 0xc000142a00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc0001582a0}, 0xc000142a00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc0001582a0}, 0xc000142a00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004270, {0x13f1e50, 0xc0001582a0}, 0xc000142a00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc0001582a0}, 0xc000142a00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc0001582a0}, 0xc000142700)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009e000, {0x13f2ff8, 0xc000028480})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:49 http: panic serving [::1]:8316: runtime error: invalid memory address or nil pointer dereference
+goroutine 11 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc0000c0000}, 0xc000092500)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc0000c0000}, 0xc000092500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc0000c0000}, 0xc000092500)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000c4000, {0x13f1e50, 0xc0000c0000}, 0xc000092500)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc0000c0000}, 0xc000092500)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc0000c0000}, 0xc000092100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ae60, {0x13f2ff8, 0xc00008a0c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:49 http: panic serving [::1]:8317: runtime error: invalid memory address or nil pointer dereference
+goroutine 12 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc000158380}, 0xc000142d00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc000158380}, 0xc000142d00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc000158380}, 0xc000142d00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000042a0, {0x13f1e50, 0xc000158380}, 0xc000142d00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc000158380}, 0xc000142d00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc000158380}, 0xc000092200)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005af00, {0x13f2ff8, 0xc00008a140})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:10:49 http: panic serving [::1]:8318: runtime error: invalid memory address or nil pointer dereference
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc000158460}, 0xc000143100)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc000158460}, 0xc000143100)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc000158460}, 0xc000143100)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000042d0, {0x13f1e50, 0xc000158460}, 0xc000143100)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc000158460}, 0xc000143100)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc000158460}, 0xc000142e00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009e0a0, {0x13f2ff8, 0xc000028600})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:11:19 http: panic serving [::1]:12179: runtime error: invalid memory address or nil pointer dereference
+goroutine 15 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc0001c4000}, 0xc0001a2300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc0001c4000}, 0xc0001a2300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc0001c4000}, 0xc0001a2300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001ca000, {0x13f1e50, 0xc0001c4000}, 0xc0001a2300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc0001c4000}, 0xc0001a2300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc0001c4000}, 0xc000092600)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005afa0, {0x13f2ff8, 0xc00008a280})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:11:19 http: panic serving [::1]:12180: runtime error: invalid memory address or nil pointer dereference
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc000158540}, 0xc000143400)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc000158540}, 0xc000143400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc000158540}, 0xc000143400)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004300, {0x13f1e50, 0xc000158540}, 0xc000143400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc000158540}, 0xc000143400)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc000158540}, 0xc000092700)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001aa000, {0x13f2ff8, 0xc00008a300})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:11:19 http: panic serving [::1]:12181: runtime error: invalid memory address or nil pointer dereference
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x137e020, 0x1598a10})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x13f3030, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x13f3030, 0xc000014040}, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x13c251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x13f1e50, 0xc000158620}, 0xc000143800)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x13d6ec0, {0x13f1e50, 0xc000158620}, 0xc000143800)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x13f1e50, 0xc000158620}, 0xc000143800)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004330, {0x13f1e50, 0xc000158620}, 0xc000143800)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000154000, {0x13f1e50, 0xc000158620}, 0xc000143800)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc000158000}, {0x13f1e50, 0xc000158620}, 0xc000143500)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009e140, {0x13f2ff8, 0xc000028780})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:11:31 connect.go:21: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:11:32 http: panic serving [::1]:12284: runtime error: invalid memory address or nil pointer dereference
+goroutine 19 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x91e020, 0xb39a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x993070, 0xc00009e010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x993070, 0xc00009e010}, {0x96251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x993070, 0xc00009e010}, {0x96251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x96251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x991e90, 0xc0001aa000}, 0xc000194300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x976ec0, {0x991e90, 0xc0001aa000}, 0xc000194300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x991e90, 0xc0001aa000}, 0xc000194300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001b4000, {0x991e90, 0xc0001aa000}, 0xc000194300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000126000, {0x991e90, 0xc0001aa000}, 0xc000194300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc00012a000}, {0x991e90, 0xc0001aa000}, 0xc000064000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00008cd20, {0x993038, 0xc000028080})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:11:32 http: panic serving [::1]:12285: runtime error: invalid memory address or nil pointer dereference
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x91e020, 0xb39a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x993070, 0xc00009e010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x993070, 0xc00009e010}, {0x96251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x993070, 0xc00009e010}, {0x96251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x96251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x991e90, 0xc0001aa0e0}, 0xc000194600)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x976ec0, {0x991e90, 0xc0001aa0e0}, 0xc000194600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x991e90, 0xc0001aa0e0}, 0xc000194600)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001b4030, {0x991e90, 0xc0001aa0e0}, 0xc000194600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000126000, {0x991e90, 0xc0001aa0e0}, 0xc000194600)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc00012a000}, {0x991e90, 0xc0001aa0e0}, 0xc000194000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00008cdc0, {0x993038, 0xc00018c000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:11:32 http: panic serving [::1]:12286: runtime error: invalid memory address or nil pointer dereference
+goroutine 50 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x91e020, 0xb39a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x993070, 0xc00009e010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x993070, 0xc00009e010}, {0x96251b, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x993070, 0xc00009e010}, {0x96251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x96251b, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x991e90, 0xc0001aa1c0}, 0xc000194a00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x976ec0, {0x991e90, 0xc0001aa1c0}, 0xc000194a00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x991e90, 0xc0001aa1c0}, 0xc000194a00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001b4060, {0x991e90, 0xc0001aa1c0}, 0xc000194a00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc000126000, {0x991e90, 0xc0001aa1c0}, 0xc000194a00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc00012a000}, {0x991e90, 0xc0001aa1c0}, 0xc000194700)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000208000, {0x993038, 0xc00018c200})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:13:39 connect.go:21: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:13:40 http: panic serving [::1]:12673: runtime error: invalid memory address or nil pointer dereference
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc0001a2000}, 0xc00018c300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc0001a2000}, 0xc00018c300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc0001a2000}, 0xc00018c300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001ac000, {0x6e0e70, 0xc0001a2000}, 0xc00018c300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc0001a2000}, 0xc00018c300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc0001a2000}, 0xc000142100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a41e0, {0x6e2018, 0xc000028280})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:13:40 http: panic serving [::1]:12674: runtime error: invalid memory address or nil pointer dereference
+goroutine 19 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc0000b80e0}, 0xc0000c4200)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc0000b80e0}, 0xc0000c4200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc0000b80e0}, 0xc0000c4200)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000b6090, {0x6e0e70, 0xc0000b80e0}, 0xc0000c4200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc0000b80e0}, 0xc0000c4200)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc0000b80e0}, 0xc00018c000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a4280, {0x6e2018, 0xc000184000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:13:40 http: panic serving [::1]:12675: runtime error: invalid memory address or nil pointer dereference
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc0000b81c0}, 0xc0000c4600)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc0000b81c0}, 0xc0000c4600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc0000b81c0}, 0xc0000c4600)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000b60c0, {0x6e0e70, 0xc0000b81c0}, 0xc0000c4600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc0000b81c0}, 0xc0000c4600)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc0000b81c0}, 0xc0000c4300)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001d6000, {0x6e2018, 0xc0000b4140})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:13:42 http: panic serving [::1]:12687: runtime error: invalid memory address or nil pointer dereference
+goroutine 22 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc000164000}, 0xc000142600)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc000164000}, 0xc000142600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc000164000}, 0xc000142600)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004180, {0x6e0e70, 0xc000164000}, 0xc000142600)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc000164000}, 0xc000142600)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc000164000}, 0xc000142200)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a4320, {0x6e2018, 0xc000028340})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:13:42 http: panic serving [::1]:12688: runtime error: invalid memory address or nil pointer dereference
+goroutine 6 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc0001640e0}, 0xc000142900)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc0001640e0}, 0xc000142900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc0001640e0}, 0xc000142900)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000041b0, {0x6e0e70, 0xc0001640e0}, 0xc000142900)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc0001640e0}, 0xc000142900)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc0001640e0}, 0xc000142300)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ab40, {0x6e2018, 0xc000028400})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:13:42 http: panic serving [::1]:12689: runtime error: invalid memory address or nil pointer dereference
+goroutine 36 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc0001641c0}, 0xc000142d00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc0001641c0}, 0xc000142d00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc0001641c0}, 0xc000142d00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000041e0, {0x6e0e70, 0xc0001641c0}, 0xc000142d00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc0001641c0}, 0xc000142d00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc0001641c0}, 0xc000142a00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001d60a0, {0x6e2018, 0xc0000285c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:13:50 http: panic serving [::1]:12721: runtime error: invalid memory address or nil pointer dereference
+goroutine 23 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc0001642a0}, 0xc000143100)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc0001642a0}, 0xc000143100)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc0001642a0}, 0xc000143100)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004210, {0x6e0e70, 0xc0001642a0}, 0xc000143100)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc0001642a0}, 0xc000143100)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc0001642a0}, 0xc000142e00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0000a43c0, {0x6e2018, 0xc0000286c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:13:50 http: panic serving [::1]:12722: runtime error: invalid memory address or nil pointer dereference
+goroutine 10 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc000164380}, 0xc000143400)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc000164380}, 0xc000143400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc000164380}, 0xc000143400)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004240, {0x6e0e70, 0xc000164380}, 0xc000143400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc000164380}, 0xc000143400)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc000164380}, 0xc0000c4700)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005abe0, {0x6e2018, 0xc0000b4240})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:13:50 http: panic serving [::1]:12723: runtime error: invalid memory address or nil pointer dereference
+goroutine 13 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x66d020, 0x887a30})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x6e2050, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x6e2050, 0xc000014040}, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x6b1514, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x6e0e70, 0xc0000b82a0}, 0xc0000c4b00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x6c5eb8, {0x6e0e70, 0xc0000b82a0}, 0xc0000c4b00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x6e0e70, 0xc0000b82a0}, 0xc0000c4b00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000b60f0, {0x6e0e70, 0xc0000b82a0}, 0xc0000c4b00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc0000a2000, {0x6e0e70, 0xc0000b82a0}, 0xc0000c4b00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b8000}, {0x6e0e70, 0xc0000b82a0}, 0xc0000c4800)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005ac80, {0x6e2018, 0xc0000b42c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:20:43 connect.go:22: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 10:20:53 connect.go:21: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:20:54 http: panic serving [::1]:7506: runtime error: invalid memory address or nil pointer dereference
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc000200000}, 0xc00016c400)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc000200000}, 0xc00016c400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc000200000}, 0xc00016c400)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000041f8, {0xfc9770, 0xc000200000}, 0xc00016c400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc000200000}, 0xc00016c400)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc000200000}, 0xc00016c100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009c1e0, {0xfca958, 0xc000028640})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:20:54 http: panic serving [::1]:7507: runtime error: invalid memory address or nil pointer dereference
+goroutine 19 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc0000b00e0}, 0xc0000bc200)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc0000b00e0}, 0xc0000bc200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc0000b00e0}, 0xc0000bc200)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000ae090, {0xfc9770, 0xc0000b00e0}, 0xc0000bc200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc0000b00e0}, 0xc0000bc200)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc0000b00e0}, 0xc00018c000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009c280, {0xfca958, 0xc000184000})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:20:54 http: panic serving [::1]:7508: runtime error: invalid memory address or nil pointer dereference
+goroutine 7 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc0001a4000}, 0xc00018c400)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc0001a4000}, 0xc00018c400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc0001a4000}, 0xc00018c400)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001a8000, {0xfc9770, 0xc0001a4000}, 0xc00018c400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc0001a4000}, 0xc00018c400)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc0001a4000}, 0xc00018c100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005b2c0, {0xfca958, 0xc0001840c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:03 http: panic serving [::1]:7523: runtime error: invalid memory address or nil pointer dereference
+goroutine 21 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc0001a40e0}, 0xc00018c800)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc0001a40e0}, 0xc00018c800)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc0001a40e0}, 0xc00018c800)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001a8030, {0xfc9770, 0xc0001a40e0}, 0xc00018c800)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc0001a40e0}, 0xc00018c800)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc0001a40e0}, 0xc00018c500)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009c320, {0xfca958, 0xc000184200})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:03 http: panic serving [::1]:7524: runtime error: invalid memory address or nil pointer dereference
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc0001a41c0}, 0xc00018cb00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc0001a41c0}, 0xc00018cb00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc0001a41c0}, 0xc00018cb00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001a8060, {0xfc9770, 0xc0001a41c0}, 0xc00018cb00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc0001a41c0}, 0xc00018cb00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc0001a41c0}, 0xc0000bc300)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001da000, {0xfca958, 0xc0000ac140})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:03 http: panic serving [::1]:7525: runtime error: invalid memory address or nil pointer dereference
+goroutine 22 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc0001a42a0}, 0xc00018cf00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc0001a42a0}, 0xc00018cf00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc0001a42a0}, 0xc00018cf00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001a8090, {0xfc9770, 0xc0001a42a0}, 0xc00018cf00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc0001a42a0}, 0xc00018cf00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc0001a42a0}, 0xc00018cc00)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009c3c0, {0xfca958, 0xc000184380})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:05 http: panic serving [::1]:7531: runtime error: invalid memory address or nil pointer dereference
+goroutine 23 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc0000b01c0}, 0xc0000bc700)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc0000b01c0}, 0xc0000bc700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc0000b01c0}, 0xc0000bc700)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000ae0c0, {0xfc9770, 0xc0000b01c0}, 0xc0000bc700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc0000b01c0}, 0xc0000bc700)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc0000b01c0}, 0xc00018d000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009c460, {0xfca958, 0xc000184480})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:05 http: panic serving [::1]:7532: runtime error: invalid memory address or nil pointer dereference
+goroutine 39 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc0001a4380}, 0xc00018d300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc0001a4380}, 0xc00018d300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc0001a4380}, 0xc00018d300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001a80c0, {0xfc9770, 0xc0001a4380}, 0xc00018d300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc0001a4380}, 0xc00018d300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc0001a4380}, 0xc0000bc400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001da0a0, {0xfca958, 0xc0000ac1c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:05 http: panic serving [::1]:7533: runtime error: invalid memory address or nil pointer dereference
+goroutine 8 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0xf55120, 0x1172b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0xfca990, 0xc000014040}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0xfca990, 0xc000014040}, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0xf99948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0xfc9770, 0xc0001a4460}, 0xc00018d700)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0xfae420, {0xfc9770, 0xc0001a4460}, 0xc00018d700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0xfc9770, 0xc0001a4460}, 0xc00018d700)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001a80f0, {0xfc9770, 0xc0001a4460}, 0xc00018d700)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0xfc9770, 0xc0001a4460}, 0xc00018d700)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0xfc9770, 0xc0001a4460}, 0xc00018d400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00005b360, {0xfca958, 0xc000184580})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:21:43 connect.go:21: sql: unknown driver "" (forgotten import?)
+2022/02/06 10:21:43 http: panic serving 127.0.0.1:7691: runtime error: invalid memory address or nil pointer dereference
+goroutine 34 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x1225120, 0x1442b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x129a990, 0xc00011a010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1299770, 0xc0001da000}, 0xc0001c6400)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x127e420, {0x1299770, 0xc0001da000}, 0xc0001c6400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1299770, 0xc0001da000}, 0xc0001c6400)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001181e0, {0x1299770, 0xc0001da000}, 0xc0001c6400)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0x1299770, 0xc0001da000}, 0xc0001c6400)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0x1299770, 0xc0001da000}, 0xc0001c6100)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009c1e0, {0x129a958, 0xc0001665c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:44 http: panic serving [::1]:7692: runtime error: invalid memory address or nil pointer dereference
+goroutine 20 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x1225120, 0x1442b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x129a990, 0xc00011a010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1299770, 0xc0000b00e0}, 0xc0000bc300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x127e420, {0x1299770, 0xc0000b00e0}, 0xc0000bc300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1299770, 0xc0000b00e0}, 0xc0000bc300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0000ae090, {0x1299770, 0xc0000b00e0}, 0xc0000bc300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0x1299770, 0xc0000b00e0}, 0xc0000bc300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0x1299770, 0xc0000b00e0}, 0xc0000bc000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000109400, {0x129a958, 0xc0000ac0c0})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:44 http: panic serving [::1]:7693: runtime error: invalid memory address or nil pointer dereference
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x1225120, 0x1442b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x129a990, 0xc00011a010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1299770, 0xc0001da0e0}, 0xc0001c6800)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x127e420, {0x1299770, 0xc0001da0e0}, 0xc0001c6800)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1299770, 0xc0001da0e0}, 0xc0001c6800)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000118210, {0x1299770, 0xc0001da0e0}, 0xc0001c6800)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0x1299770, 0xc0001da0e0}, 0xc0001c6800)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0x1299770, 0xc0001da0e0}, 0xc0001c6500)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009c280, {0x129a958, 0xc000166740})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:44 http: panic serving [::1]:7701: runtime error: invalid memory address or nil pointer dereference
+goroutine 22 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x1225120, 0x1442b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x129a990, 0xc00011a010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1299770, 0xc000066000}, 0xc00005c300)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x127e420, {0x1299770, 0xc000066000}, 0xc00005c300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1299770, 0xc000066000}, 0xc00005c300)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000004018, {0x1299770, 0xc000066000}, 0xc00005c300)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0x1299770, 0xc000066000}, 0xc00005c300)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0x1299770, 0xc000066000}, 0xc00005c000)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc0001094a0, {0x129a958, 0xc000028080})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:48 http: panic serving [::1]:7735: runtime error: invalid memory address or nil pointer dereference
+goroutine 6 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x1225120, 0x1442b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x129a990, 0xc00011a010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1299770, 0xc0001da1c0}, 0xc0001c6c00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x127e420, {0x1299770, 0xc0001da1c0}, 0xc0001c6c00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1299770, 0xc0001da1c0}, 0xc0001c6c00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000118240, {0x1299770, 0xc0001da1c0}, 0xc0001c6c00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0x1299770, 0xc0001da1c0}, 0xc0001c6c00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0x1299770, 0xc0001da1c0}, 0xc0000bc400)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000078000, {0x129a958, 0xc0000ac200})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:48 http: panic serving [::1]:7736: runtime error: invalid memory address or nil pointer dereference
+goroutine 37 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x1225120, 0x1442b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x129a990, 0xc00011a010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1299770, 0xc0001da2a0}, 0xc0001c6f00)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x127e420, {0x1299770, 0xc0001da2a0}, 0xc0001c6f00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1299770, 0xc0001da2a0}, 0xc0001c6f00)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc000118270, {0x1299770, 0xc0001da2a0}, 0xc0001c6f00)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0x1299770, 0xc0001da2a0}, 0xc0001c6f00)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0x1299770, 0xc0001da2a0}, 0xc0001c6900)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc00009c320, {0x129a958, 0xc000166840})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+2022/02/06 10:21:48 http: panic serving [::1]:7737: runtime error: invalid memory address or nil pointer dereference
+goroutine 25 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1801 +0x13a
+panic({0x1225120, 0x1442b50})
+	C:/Program Files/Go/src/runtime/panic.go:1047 +0x262
+database/sql.(*DB).conn(0x0, {0x129a990, 0xc00011a010}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1260 +0x63
+database/sql.(*DB).query(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0}, 0x1)
+	C:/Program Files/Go/src/database/sql/sql.go:1695 +0xba
+database/sql.(*DB).QueryContext(0x0, {0x129a990, 0xc00011a010}, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1674 +0xfc
+database/sql.(*DB).Query(0x0, {0x1269948, 0x15}, {0x0, 0x0, 0x0})
+	C:/Program Files/Go/src/database/sql/sql.go:1691 +0xc8
+ecommerce/router.GetProducts({0x1299770, 0xc0001da380}, 0xc0001c7200)
+	f:/files/220130/ecommerce/router/products.go:25 +0xb8
+net/http.HandlerFunc.ServeHTTP(0x127e420, {0x1299770, 0xc0001da380}, 0xc0001c7200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+ecommerce/router.SetHeader.func1({0x1299770, 0xc0001da380}, 0xc0001c7200)
+	f:/files/220130/ecommerce/router/header.go:23 +0x367
+net/http.HandlerFunc.ServeHTTP(0xc0001182a0, {0x1299770, 0xc0001da380}, 0xc0001c7200)
+	C:/Program Files/Go/src/net/http/server.go:2046 +0x43
+github.com/gorilla/mux.(*Router).ServeHTTP(0xc00009a000, {0x1299770, 0xc0001da380}, 0xc0001c7200)
+	C:/Users/UserK/go/pkg/mod/github.com/gorilla/mux@v1.8.0/mux.go:210 +0x262
+net/http.serverHandler.ServeHTTP({0xc0000b0000}, {0x1299770, 0xc0001da380}, 0xc0000bc500)
+	C:/Program Files/Go/src/net/http/server.go:2878 +0x47a
+net/http.(*conn).serve(0xc000109540, {0x129a958, 0xc0000ac280})
+	C:/Program Files/Go/src/net/http/server.go:1929 +0x18b8
+created by net/http.(*Server).Serve
+	C:/Program Files/Go/src/net/http/server.go:3033 +0xa38
+e-commerce: 2022/02/06 10:21:53 connect.go:21: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 10:22:48 connect.go:21: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 10:24:24 connect.go:21: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 10:24:33 connect.go:21: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 10:25:00 connect.go:21: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 10:25:10 connect.go:21: sql: unknown driver "" (forgotten import?)
+e-commerce: 2022/02/06 10:25:28 connect.go:21: sql: unknown driver "" (forgotten import?)

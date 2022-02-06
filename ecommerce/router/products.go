@@ -37,7 +37,8 @@ func GetProducts(res http.ResponseWriter, req *http.Request) {
 
 	for rows.Next() {
 		var row structure.Products
-		err := rows.Scan(&row.Id, &row.Name, &row.Price, &row.Vendor, &row.Image, &row.Category, &row.Star, &row.VendorItem, &row.Created)
+		err := rows.Scan(&row.Id, &row.Name, &row.Price, &row.Vendor, &row.Image,
+			&row.Category, &row.Star, &row.VendorItem, &row.Created, &row.SellerId)
 		if err != nil {
 			log.Println(err)
 			resJson.Error = true
@@ -55,4 +56,22 @@ func GetProducts(res http.ResponseWriter, req *http.Request) {
 	productsJson, _ := json.Marshal(resJson)
 	res.WriteHeader(200)
 	fmt.Fprint(res, string(productsJson))
+}
+
+func addProduct(res http.ResponseWriter, req *http.Request) {
+	var body structure.Products
+	var resJson resJson
+
+	err := json.NewDecoder(req.Body).Decode(&body)
+	if err != nil {
+		log.Println(err)
+		resJson.Error = true
+		resJson.Message = "Not Found"
+		productsJson, _ := json.Marshal(resJson)
+		res.WriteHeader(404)
+		fmt.Fprint(res, string(productsJson))
+		return
+	}
+
+	// body.
 }
