@@ -4,11 +4,10 @@ import (
 	"database/sql"
 	"ecommerce/logger"
 	"ecommerce/structure"
-	"encoding/json"
-	"io/ioutil"
 	"os"
 
 	_ "github.com/go-sql-driver/mysql"
+	"github.com/joho/godotenv"
 )
 
 var DB = conn()
@@ -19,7 +18,7 @@ func conn() (db *sql.DB) {
 	db, err := sql.Open(config.Driver, config.User+":"+config.Password+"@/"+config.Database+"?parseTime=true")
 
 	if err != nil {
-		log.Println(err)
+		log.Fatalln(err)
 	}
 
 	db.SetMaxIdleConns(2)
@@ -30,22 +29,16 @@ func conn() (db *sql.DB) {
 
 func getConfig() structure.DBConfig {
 	var config structure.DBConfig
-	data, err := os.Open("src/config/db.json")
-	if err != nil {
-		log.Println(err)
-	}
-	defer data.Close()
 
-	byteValue, err := ioutil.ReadAll(data)
+	err := godotenv.Load(".env")
 	if err != nil {
-		log.Println(err)
+		log.Fatalln(err)
 	}
 
-	err = json.Unmarshal(byteValue, &config)
-
-	if err != nil {
-		log.Println(err)
-	}
+	config.User = os.Getenv("USER")
+	config.Database = os.Getenv("DATABASE")
+	config.Driver = os.Getenv("DRIVER")
+	config.Password = os.Getenv("PASSWORD")
 
 	return config
 }
