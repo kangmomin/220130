@@ -20,18 +20,24 @@ type resJson struct {
 	Data    []structure.Products `json:"data"`
 }
 
-func GetProducts(res http.ResponseWriter, req *http.Request) { //여러개의 row를 가져옴
+//error 처리
+func errProcess(res http.ResponseWriter, resJson *resJson, message string, code int, err error) {
+	log.Println(err)
+	resJson.Error = true
+	resJson.Message = message
+	data, _ := json.Marshal(resJson)
+	res.WriteHeader(code)
+	fmt.Fprint(res, string(data))
+}
+
+//여러개의 제품 row를 가져옴
+func GetProducts(res http.ResponseWriter, req *http.Request) {
 	var resJson resJson
 	query := "SELECT * FROM product"
 
 	rows, err := db.Query(query)
 	if err != nil {
-		log.Println(err)
-		resJson.Error = true
-		resJson.Message = "Database Error"
-		productsJson, _ := json.Marshal(resJson)
-		res.WriteHeader(500)
-		fmt.Fprint(res, string(productsJson))
+		errProcess(res, &resJson, "query error", 400, err)
 		return
 	}
 
@@ -42,12 +48,7 @@ func GetProducts(res http.ResponseWriter, req *http.Request) { //여러개의 ro
 		err := rows.Scan(&row.Id, &row.Name, &row.Price, &row.Vendor, &row.Image,
 			&row.Category, &row.Star, &row.VendorItem, &row.Created, &row.SellerId)
 		if err != nil {
-			log.Println(err)
-			resJson.Error = true
-			resJson.Message = "Not Found"
-			productsJson, _ := json.Marshal(resJson)
-			res.WriteHeader(404)
-			fmt.Fprint(res, string(productsJson))
+			errProcess(res, &resJson, "Not Found", 404, err)
 			return
 		}
 		products = append(products, row)
@@ -71,12 +72,7 @@ func GetProduct(res http.ResponseWriter, req *http.Request) {
 		&resJson.Data[0].Category, &resJson.Data[0].Star, &resJson.Data[0].VendorItem,
 		&resJson.Data[0].Created)
 	if err != nil {
-		log.Println(err)
-		resJson.Error = true
-		resJson.Message = "execute error"
-		res.WriteHeader(400)
-		productJson, _ := json.Marshal(resJson)
-		fmt.Fprint(res, string(productJson))
+		errProcess(res, &resJson, "query error", 400, err)
 		return
 	}
 
