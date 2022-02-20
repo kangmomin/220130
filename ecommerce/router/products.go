@@ -7,6 +7,8 @@ import (
 	"encoding/json"
 	"fmt"
 	"net/http"
+
+	"github.com/gorilla/mux"
 )
 
 var db = database.DB
@@ -18,7 +20,7 @@ type resJson struct {
 	Data    []structure.Products `json:"data"`
 }
 
-func GetProducts(res http.ResponseWriter, req *http.Request) {
+func GetProducts(res http.ResponseWriter, req *http.Request) { //여러개의 row를 가져옴
 	var resJson resJson
 	query := "SELECT * FROM product"
 
@@ -58,20 +60,45 @@ func GetProducts(res http.ResponseWriter, req *http.Request) {
 	fmt.Fprint(res, string(productsJson))
 }
 
-func addProduct(res http.ResponseWriter, req *http.Request) {
-	var body structure.Products
+func GetProduct(res http.ResponseWriter, req *http.Request) {
 	var resJson resJson
+	productId := mux.Vars(req)["id"]
+	query := "SELECT * FROM product WHERE id=?"
 
-	err := json.NewDecoder(req.Body).Decode(&body)
+	err := db.QueryRow(query, productId).Scan(
+		&resJson.Data[0].Id, &resJson.Data[0].SellerId, &resJson.Data[0].Name,
+		&resJson.Data[0].Price, &resJson.Data[0].Vendor, &resJson.Data[0].Image,
+		&resJson.Data[0].Category, &resJson.Data[0].Star, &resJson.Data[0].VendorItem,
+		&resJson.Data[0].Created)
 	if err != nil {
 		log.Println(err)
 		resJson.Error = true
-		resJson.Message = "Not Found"
-		productsJson, _ := json.Marshal(resJson)
-		res.WriteHeader(404)
-		fmt.Fprint(res, string(productsJson))
+		resJson.Message = "execute error"
+		res.WriteHeader(400)
+		productJson, _ := json.Marshal(resJson)
+		fmt.Fprint(res, string(productJson))
 		return
 	}
 
-	// body.
+	result, _ := json.Marshal(resJson)
+	res.WriteHeader(200)
+	fmt.Fprint(res, string(result))
 }
+
+// func addProduct(res http.ResponseWriter, req *http.Request) {
+// 	var body structure.Products
+// 	var resJson resJson
+
+// 	err := json.NewDecoder(req.Body).Decode(&body)
+// 	if err != nil {
+// 		log.Println(err)
+// 		resJson.Error = true
+// 		resJson.Message = "Not Found"
+// 		productsJson, _ := json.Marshal(resJson)
+// 		res.WriteHeader(404)
+// 		fmt.Fprint(res, string(productsJson))
+// 		return
+// 	}
+
+// 	// body.
+// }

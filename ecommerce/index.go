@@ -13,6 +13,7 @@ func main() {
 	app.Use(router.SetHeader)
 
 	app.HandleFunc("/products", router.GetProducts).Methods("GET")
+	app.HandleFunc("/product/{id}", router.GetProduct).Methods("GET")
 
 	http.ListenAndServe(":80", app)
 }
