@@ -1,2 +1,3 @@
 ecommerce/src/*
 ecommerce/src/log/error.log
+ecommerce/.env
