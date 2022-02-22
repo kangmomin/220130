@@ -91,20 +91,23 @@ func GetProduct(res http.ResponseWriter, req *http.Request) {
 	fmt.Fprint(res, string(result))
 }
 
-// func addProduct(res http.ResponseWriter, req *http.Request) {
-// 	var body structure.Products
-// 	var resJson resJson
+//상품 추가
+func addProduct(res http.ResponseWriter, req *http.Request) {
+	var body structure.Products
+	var resJson resJson
 
-// 	err := json.NewDecoder(req.Body).Decode(&body)
-// 	if err != nil {
-// 		log.Println(err)
-// 		resJson.Error = true
-// 		resJson.Message = "Not Found"
-// 		productsJson, _ := json.Marshal(resJson)
-// 		res.WriteHeader(404)
-// 		fmt.Fprint(res, string(productsJson))
-// 		return
-// 	}
+	err := json.NewDecoder(req.Body).Decode(&body)
+	if err != nil {
+		errProcess(res, &resJson, "", 400, err)
+		return
+	}
 
-// 	// body.
-// }
+	query := "INSERT INTO product (sellerId, name, price, vendor, image, category, star, vendorItem) VALUE (?, ?, ?, ?, ?, ?, ?, ?)"
+	stmt, err := db.Prepare(query)
+	if err != nil {
+		errProcess(res, &resJson, "prepare query error", 400, err)
+		return
+	}
+
+	data, err = stmt.Exec(body)
+}
