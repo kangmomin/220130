@@ -34,8 +34,13 @@ func errProcess(res http.ResponseWriter, resJson *resJson, message string, code 
 func GetProducts(res http.ResponseWriter, req *http.Request) {
 	var resJson resJson
 	query := "SELECT * FROM product"
+	stmt, err := db.Prepare(query)
+	if err != nil {
+		errProcess(res, &resJson, "prepare query error", 400, err)
+		return
+	}
 
-	rows, err := db.Query(query)
+	rows, err := stmt.Query(query)
 	if err != nil {
 		errProcess(res, &resJson, "query error", 400, err)
 		return
@@ -65,8 +70,13 @@ func GetProduct(res http.ResponseWriter, req *http.Request) {
 	var resJson resJson
 	productId := mux.Vars(req)["id"]
 	query := "SELECT * FROM product WHERE id=?"
+	stmt, err := db.Prepare(query)
+	if err != nil {
+		errProcess(res, &resJson, "prepare query error", 400, err)
+		return
+	}
 
-	err := db.QueryRow(query, productId).Scan(
+	err = stmt.QueryRow(query, productId).Scan(
 		&resJson.Data[0].Id, &resJson.Data[0].SellerId, &resJson.Data[0].Name,
 		&resJson.Data[0].Price, &resJson.Data[0].Vendor, &resJson.Data[0].Image,
 		&resJson.Data[0].Category, &resJson.Data[0].Star, &resJson.Data[0].VendorItem,
