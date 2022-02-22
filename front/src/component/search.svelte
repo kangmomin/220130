@@ -54,7 +54,7 @@
 
 <div id="container">
     {#if data.length < 1}
-        <h1 style="font-size:50px">page not found</h1>
+        <h1 style="font-size:50px; margin: 0 auto;">page not found</h1>
     {:else}
     {#each data as data}
     <!-- svelte-ignore a11y-invalid-attribute -->
