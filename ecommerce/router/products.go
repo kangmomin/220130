@@ -20,6 +20,12 @@ type resJson struct {
 	Data    []structure.Products `json:"data"`
 }
 
+type resJsonId struct {
+	Message string `json:"message"`
+	Error   bool   `json:"error"`
+	Data    int64  `json:"rowId"`
+}
+
 //error 처리
 func errProcess(res http.ResponseWriter, resJson *resJson, message string, code int, err error) {
 	log.Println(err)
@@ -95,6 +101,7 @@ func GetProduct(res http.ResponseWriter, req *http.Request) {
 func addProduct(res http.ResponseWriter, req *http.Request) {
 	var body structure.Products
 	var resJson resJson
+	var resJsonId resJsonId
 
 	err := json.NewDecoder(req.Body).Decode(&body)
 	if err != nil {
@@ -109,5 +116,18 @@ func addProduct(res http.ResponseWriter, req *http.Request) {
 		return
 	}
 
-	data, err = stmt.Exec(body)
+	data, err := stmt.Exec(body)
+	if err != nil {
+		errProcess(res, &resJson, "can't insert", 400, err)
+		return
+	}
+
+	resJsonId.Data, _ = data.RowsAffected()
+	resJsonId.Message = "success"
+	result, _ := json.Marshal(resJsonId)
+	res.WriteHeader(http.StatusCreated)
+	fmt.Fprint(res, string(result))
 }
+
+//user session(?)을 랜덤 바이트로 뽑아서 일정 시간동안만 저장해 놓을 것이기 떄문에
+//user id를 통해 pk를 가져올 수 있는 함수를 만들어야 할듯 함
