@@ -1,3 +1,3 @@
-git clone https://github.com/koldin108902/220130
+git clone https://github.com/kangmomin/220130
 
-publish search page: https://koldin108902.github.io/220130/publishing/search.html
+publish search page: https://kangmomin.github.io/220130/publishing/search.html
